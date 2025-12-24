@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60">
+  <rect width="60" height="60" rx="8" fill="#AA151B"/>
+  <text x="30" y="24" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#F1BF00" text-anchor="middle">AEAT</text>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="7" fill="#F1BF00" text-anchor="middle">ESPAÑA</text>
+  <rect x="10" y="47" width="40" height="3" fill="#AA151B"/>
+  <rect x="10" y="50" width="40" height="4" fill="#F1BF00"/>
+  <rect x="10" y="54" width="40" height="3" fill="#AA151B"/>
+</svg>
